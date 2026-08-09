@@ -51,6 +51,4 @@ go build -o goPorts ./cmd/goPorts
 ./goPorts --external --json
 ```
 
-## License
 
-Subject to the terms of the Mozilla Public License, v. 2.0. Copyright (c) 2026 Arthur Gray. See [LICENSE](LICENSE) for details.
